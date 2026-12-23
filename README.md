@@ -303,7 +303,8 @@ GitHub acts as the source of truth for the application deployment.
 
 After completing and testing the pipeline, the application was successfully deployed on AWS EKS.
 
-![Successful Argo CD Deployment](images/argocd-deployment.webp)
+<img width="1910" height="838" alt="Screenshot from 2026-12-23 12-36-27" src="https://github.com/user-attachments/assets/4bb57e02-b710-4a87-8630-137a98c73be7" />
+
 
 The Argo CD dashboard showed:
 
