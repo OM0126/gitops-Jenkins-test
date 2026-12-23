@@ -1,3 +1,4 @@
+
 pipeline {
     agent {
         label 'jenkins-agent'
@@ -24,7 +25,7 @@ pipeline {
             steps {
                 sh """
                     cat deployment.yaml
-                    sed -i 's/${APP_NAME}.*/${APP_NAME}:${IMAGE_TAG}/g' deployment.yaml
+                    sed -i 's|om0126/${APP_NAME}:.*|${IMAGE_TAG}|g' deployment.yaml
                     cat deployment.yaml
                 """
             }
