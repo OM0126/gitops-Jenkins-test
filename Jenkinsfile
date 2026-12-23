@@ -25,7 +25,7 @@ pipeline {
             steps {
                 sh """
                     cat deployment.yaml
-                    sed -i 's|om0126/${APP_NAME}:.*|${IMAGE_TAG}|g' deployment.yaml
+                    sed -i 's|image:.*|image: om0126/${APP_NAME}:${IMAGE_TAG}|g' deployment.yaml
                     cat deployment.yaml
                 """
             }
